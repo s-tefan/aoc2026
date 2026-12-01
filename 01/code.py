@@ -1,4 +1,4 @@
-def partone(file):
+def partonetwo(file):
     cd = dict()
     for line in file:
         id = int(line)
@@ -7,13 +7,11 @@ def partone(file):
         else:
             cd[id] = 1
     scd = sorted(cd.items(), key = lambda x: x[1])
-    return scd[-3][0]*scd[-2][0]*scd[-1][0]
+    return scd[-3][0]*scd[-2][0]*scd[-1][0], scd[0][0]*scd[1][0]*scd[2][0]
 
-
-def parttwo(file):
-    return None
 
 with open('input.txt') as f:
-    print(partone(f))
-    f.seek(0)
-    print(parttwo(f))
+    print(partonetwo(f))
+
+    
+    
