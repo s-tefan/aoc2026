@@ -7,7 +7,7 @@ def grej(intext):
             return n
 
 
-with open("input.txt") as f:
+with open("input") as f:
     s = 0
     st = ''    
     for line in f:
