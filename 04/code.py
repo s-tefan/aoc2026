@@ -11,7 +11,7 @@ with open("input") as f:
     s = 0
     st = ''    
     for line in f:
-        s += grej(line.strip())
+        s += grej(line.strip()) # type: ignore
         st += line.strip()
     print(s)
     print(grej(st))
