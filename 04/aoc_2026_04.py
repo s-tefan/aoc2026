@@ -4,8 +4,8 @@ def grej(intext):
         instrs = [text[k:k+n] for k in range(0,len(text),n)]
         apa = [{instr[i] for instr in instrs} for i in range(len(instrs[0]))]
         if all(len(s.difference({'?'})) <= 1 for s in apa):
-            break
-    return n
+            return n
+
 
 with open("input.txt") as f:
     s = 0
