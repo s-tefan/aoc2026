@@ -29,13 +29,11 @@ def traverse(g):
 def coordinates(g):
     corners = set(filter(lambda x: len(g[x]) == 2, g))
     perimeter_set = set(filter(lambda x: len(g[x]) <= 3, g))
-    #print(corners, perimeter_set)
     perimeter_list = []
     c = corners.pop()
     perimeter_list.append(c)
     a = set(g[c]).pop()
     while True:
-        #print(a)
         perimeter_list.append(a)
         b = g[a] & (perimeter_set - set(perimeter_list))
         if not b:
