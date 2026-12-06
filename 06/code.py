@@ -16,7 +16,7 @@ def read(file):
                 g[bb] = {a}
     return(g)
             
-def traverse(g):
+def skintheonion(g):
     while len(g) > 1:
         #print(len(g))
         s = set(filter(lambda x: len(g[x]) >= 4, g))
@@ -72,7 +72,7 @@ def coordinates(g):
 
 with open('input') as f:
     g = read(f)
-    print(traverse(g))
+    print(skintheonion(g))
     f.seek(0)
     g = read(f)
 x, y = coordinates(g)['2026']
